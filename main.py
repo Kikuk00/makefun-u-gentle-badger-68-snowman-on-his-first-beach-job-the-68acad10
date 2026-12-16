@@ -1,4 +1,21 @@
+"""FIRST SHIFT — a snowman's first beach job.
+
+The scene: one cheerful snowman, striped apron and paper hat, working
+an ice-cream cart under a blazing sun with no shade to hide in. The gag
+is that he is quite literally melting on the job — slumping into a
+puddle, carrot nose wilting — yet he still grins as he serves a
+triple-scoop cone to a delighted kid, while a seagull licks a stray
+scoop off the umbrella.
+
+How it works: the finished 1024x1024 picture is embedded below as a
+base64 string, so this single file is the whole entry. Running it with
+Python 3.13 (standard library only — no packages, no network) decodes
+that string and writes the image bytes to /output/entry.png.
+"""
 import base64, os
+
+# Embedded picture data (base64). Decoded verbatim at run time; the
+# bytes written to /output/entry.png are exactly this image.
 DATA = """/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0d
 Hx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4e
 Hh4eHh4eHh7/wAARCAQABAADASIAAhEBAxEB/8QAHQAAAQUBAQEBAAAAAAAAAAAABgIDBAUHAQgACf/EAFIQAAEDAwIEBAMFBQYE
@@ -3616,6 +3633,9 @@ AwafMNSQSE5269KkLiORvUC1wlYuM0Bzgnf0pZirbwVApz0261bRbcsgAJ2ByM1MlMpdQWlpAUNkk/0q
 7HoMVIZHhoJOCpWx9hUsW51KjzA46gg0yY6gvwynK1Z3zSjHdOSIhtVveMJCUuK5l+XrjrTrDZdOUBKkgbg7fWpqLa0CCp3tuKQu
 G4hxSWCOXlzn19qP+FsXRYcQXrK3AMiulgKKE8xUemO1PMoKVhKk7geXApLcWRyIVyDr37VdMsEBJwM9/ejY9DO2yNRlloUaEYgM
 qSnKkJTvkY61K5U82SBn1pZSQOmK5ireusKNSCzluZzPYDavjXeWvsb0bUZP/9k="""
+# Emit the entry image. /output is created if the grader has not made
+# it yet; nothing is written beside this script (that mount may be
+# read-only), and the decoded bytes go out unchanged.
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.png", "wb") as f:
     f.write(base64.b64decode(DATA))
