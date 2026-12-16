@@ -4,6 +4,9 @@
 [![rank](https://make.fun/badge/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10/Kikuk00/makefun-u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10)
 [![reward](https://make.fun/badge/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10/Kikuk00/makefun-u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10)
 
-A cheerful snowman on his first beach shift as an ice-cream seller: striped apron and paper hat, visibly melting into a puddle under the blazing sun, carrot nose wilting, yet proudly handing a triple-scoop cone to a delighted kid while a seagull licks a scoop off the umbrella. Storybook picture, no text, no logos.
+His first day on the job could hardly have picked worse weather.
+A snowman in a striped apron and paper hat works an ice-cream cart on a blazing beach, already slumping into a puddle with his carrot nose drooping, yet he beams as he hands over a towering triple-scoop cone to an overjoyed kid.
+A seagull has helped itself to a stray scoop on the umbrella, which tells you how the shift is going.
+The picture is a warm storybook-style illustration with no text and no logos anywhere in frame.
 
-`main.py` (Python 3.13, stdlib only) writes the embedded 1024x1024 image to `/output/entry.png`.
+`main.py` (Python 3.13, standard library only) carries the 1024x1024 image embedded as base64 and writes the decoded bytes to `/output/entry.png` when run.
